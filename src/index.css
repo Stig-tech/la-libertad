@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-50: #eef4fc;
+  --color-royal-100: #d8e6f8;
+  --color-royal-500: #1a5fc4;
+  --color-royal-600: #0047ab;
+  --color-royal-700: #003a8c;
+  --color-royal-800: #002d6e;
+  --color-royal-900: #021f4b;
+
+  --color-gold-300: #f0d489;
+  --color-gold-400: #e3bb55;
+  --color-gold-500: #d4a72c;
+  --color-gold-600: #b8901f;
+
+  --color-cream-50: #fdfbf6;
+  --color-cream-100: #faf5ea;
+  --color-cream-200: #f3ead8;
+
+  --color-terracotta-400: #d98e63;
+  --color-terracotta-500: #c96f4a;
+  --color-terracotta-600: #a85537;
+
+  --color-wood-500: #8a6543;
+  --color-wood-700: #5e4128;
+  --color-wood-900: #3a2818;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Nunito Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream-50);
+  color: var(--color-wood-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-royal-600);
+  color: #fff;
+}
+
+/* Subtle Salvadoran textile-inspired diamond pattern */
+.textile-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230047AB' stroke-opacity='0.08'%3E%3Cpath d='M24 2 46 24 24 46 2 24z'/%3E%3Cpath d='M24 12 36 24 24 36 12 24z'/%3E%3Ccircle cx='24' cy='24' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.textile-pattern-light {
+  background-image: url("data:image/svg+xml,%3Csvg width='48' height='48' viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.1'%3E%3Cpath d='M24 2 46 24 24 46 2 24z'/%3E%3Cpath d='M24 12 36 24 24 36 12 24z'/%3E%3Ccircle cx='24' cy='24' r='3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
