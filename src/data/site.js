@@ -49,7 +49,7 @@ export const menuItems = [
   {
     name: 'Pupusas de Queso',
     description:
-      'Handmade pupusas filled with melted quesillo cheese — simple, comforting, and made exactly the way abuela taught us.',
+      'Handmade pupusas filled with melted quesillo cheese. Simple, comforting, and made exactly the way abuela taught us.',
     price: '$3.25',
     image: wm('thumb/f/fd/Typical_serving_of_Pupusas_in_El_Salvador.jpg/1280px-Typical_serving_of_Pupusas_in_El_Salvador.jpg'),
   },
@@ -70,7 +70,7 @@ export const menuItems = [
   {
     name: 'Empanadas de Leche',
     description:
-      'Sweet fried plantain empanadas filled with creamy vanilla custard and dusted with sugar — the perfect Salvadoran dessert.',
+      'Sweet fried plantain empanadas filled with creamy vanilla custard and dusted with sugar, the perfect Salvadoran dessert.',
     price: '$5.50',
     image: wm('thumb/8/89/Empanaditas_de_leche.JPG/1280px-Empanaditas_de_leche.JPG'),
     tag: 'Sweet Treat',
@@ -85,7 +85,7 @@ export const menuItems = [
   {
     name: 'Horchata',
     description:
-      'House-made Salvadoran horchata de morro — creamy, lightly spiced, and served ice cold. Refreshingly different from any other.',
+      'House-made Salvadoran horchata de morro. Creamy, lightly spiced, and served ice cold. Refreshingly different from any other.',
     price: '$3.75',
     image: wm('thumb/b/b2/Horchata_de_arroz.jpg/1280px-Horchata_de_arroz.jpg'),
   },
@@ -163,7 +163,7 @@ export const reviews = [
   {
     name: 'Kevin R.',
     rating: 4,
-    text: 'Authentic, generous portions, and fair prices. The pollo asado is smoky and juicy, and the Salvadoran coffee is the real deal. Gets busy on weekends — worth the wait.',
+    text: 'Authentic, generous portions, and fair prices. The pollo asado is smoky and juicy, and the Salvadoran coffee is the real deal.',
     date: 'May 2026',
   },
 ]
@@ -187,6 +187,6 @@ export const cultureHighlights = [
   {
     icon: 'cooking',
     title: 'Traditional Cooking',
-    text: 'From hand-patted masa to slow-simmered recaudo, we cook the traditional way — no shortcuts, just time and care.',
+    text: 'From hand-patted masa to slow-simmered recaudo, we cook the traditional way, no shortcuts, just time and care.',
   },
 ]
